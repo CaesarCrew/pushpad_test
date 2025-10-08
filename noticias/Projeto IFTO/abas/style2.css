@@ -1,0 +1,178 @@
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    .portal {
+        height: 60px;
+        width: 100%;
+        background-color: #2a7fbc;
+    }
+    
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 13px;
+        padding-right: 60%;
+    }
+    
+    nav ul li {
+        list-style-type: none;
+        display: inline-block;
+        padding: 10px 20px;
+    }
+    
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    
+    nav ul li a:hover {
+        color: #c9c9c9;
+        transition: .3s;
+    }
+    
+    .logo {
+        padding-left: 115px;
+        margin-top: 25px;
+    }
+    
+    .box {
+        position: relative;
+        background-color: #2a7fbc;
+        width: 80%;
+        margin-left: 140px;
+        margin-top: -2.5%;
+        padding: 10px;
+        
+    }
+    
+    .p01 {
+        color: white;
+        font-size: 22px;
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        font-weight: 400;
+        
+    }
+
+    .h01 {
+        color: #2a7fbc;
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        font-size: 30px;
+        margin-left: 90px;
+    }
+
+    .p02 {
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        font-size: 17px;
+        margin-left: 600px;
+        margin-top: -11.5%;
+    }
+
+    .p03 {
+        font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+        margin-left: 600px;
+        margin-top: 0.5%;
+        font-size: 13px;
+    }
+
+    .vl {
+        border-left: 1px solid rgb(219, 216, 216);
+        height: 50px;
+        position: absolute;
+        left: 765px;
+        margin-left: -3px;
+        top: 0;
+        margin-top: 54.5%;
+    }
+
+    .p04 {
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        font-size: 17px;
+        margin-left: 800px;
+        margin-top: -3.4%;
+    }
+
+    .p05 {
+        font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+        margin-left: 800px;
+        margin-top: 0.5%;
+        font-size: 15px;
+    }
+
+    .v2 {
+        border-left: 1px solid rgb(219, 216, 216);
+        height: 50px;
+        position: absolute;
+        left: 950px;
+        margin-left: -3px;
+        top: 0;
+        margin-top: 54.5%;
+    }
+
+    .p06 {
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        font-size: 17px;
+        margin-left: 1000px;
+        margin-top: -3.5%;
+    }
+
+    .logoface {
+        margin-left: 980px;
+    }
+
+    .logotwit {
+        margin-left: 1px;
+        margin-top: -1%;
+    }
+
+    .logoyout {
+        margin-left: 1px;
+        margin-top: -1%;
+    }
+
+    .logowix {
+        margin-left: 1px;
+        margin-top: -1%;
+    }
+    
+    .row {
+        padding: 0 20px;
+        display: table;
+        width: 100%;
+    }
+    form {
+        width: 40%;
+        margin: 0 auto;
+        margin-right: 200px;
+        margin-top: -8%;
+    }
+
+    input, textarea{
+        width: 100%;
+        padding: 7px;
+        margin-bottom: 1em;
+        font: 1em sans-serif;
+        border: 1px solid #999;
+    }
+
+    button{
+        background-color:#2a7fbc;
+        border: 1px solid #2a7fbc;
+        color: white;
+        font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+        padding: 10px;
+        width: 100%;
+        font-size: 17px;
+    }
+
+    @media screen and (max-width: 768px) {
+        form {
+            width: 100%;
+        }
+    }
+    

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <style>
+        body{
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+             background-image: linear-gradient(45deg, #2A7FBC, #64C9F3, #27A9E0);
+         }
+         div{
+             background-color: rgba(255, 255, 255, 0.8);
+             position: absolute;
+             top: 50%;
+             left: 50%;
+             transform: translate(-50%,-50%);
+             padding: 80px;
+             padding-top: 70px;
+             padding-right: 550px;
+             border-radius: 20px;
+             color: rgb(0, 0, 0);
+             
+         }
+         input{
+             padding: 15px;
+             padding-right: 100px;
+             border: none;
+             border-radius: 6px;
+             outline-color: #27A9E0;
+         }
+         button{
+             background-color: dodgerblue;
+             border: none;
+             padding: 15px;
+             width: 100%;
+             border-radius: 9px;
+             color: white;
+             font-size: 16px;
+             cursor: pointer;
+         }
+         button:hover {
+             background-color: deepskyblue;
+         }
+         section img {
+             position: fixed;
+             width: 50%;
+             left: 400px;
+             top: 50px;
+             border-radius: 20px;
+         }
+         a{
+             position: fixed;
+             left: 230px;
+             top: 370px;
+         }
+         p{
+             position: fixed;
+             left: 100px;
+             top: 355px;
+
+         }
+         h1{
+             font-size: 45px;
+             position: fixed;
+             top: -6px;
+         }
+         h2{
+             font-size: 15px;
+             position: fixed;
+             top: 63px;
+             left: 81px;
+             color: #0b648a;
+             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         }
+
+    </style>
+</head>
+<body>
+    <form method=”POST” action=”cadastro.php”>
+
+    <div>
+        <h1>Registre-se</h1>
+        <h2>e tenha acesso a aba Exclusivos!</h2>
+        <!--<br><br>
+        <input type="text" placeholder="Seu Nome" required>
+        <br><br>-->
+        <input type="email" name="login" id="login" placeholder="E-mail" required>
+        <br><br>
+        <input type="password" name="senha" id="senha" placeholder="Senha" required>
+        <br><br>
+        <button><a href="formulario.html">Cadastrar</a></button>
+
+        <section>
+           <img src="https://cdn.dribbble.com/users/285475/screenshots/1240087/media/fbd5c7472f9f6ca9a913d17ea8700c2d.gif" alt="News">
+       </section>
+
+       <p>Já é um membro? 
+        <a href="login.html">Faça o Login</a></p>
+
+    </div>
+    
+</body>
+</html> 

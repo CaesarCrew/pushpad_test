@@ -1,0 +1,381 @@
+body{width: 100%;}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.portal{
+    height: 60px;
+    width: 100%;
+    background-color: #2a7fbc;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 13px;
+    padding-right: 60%;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #c9c9c9;
+    transition: .3s;
+}
+
+.logo{
+    padding-left: 115px;
+    margin-top: 25px;
+}
+.box{
+    background-color: #2a7fbc;
+    width: 100%;
+    margin-top: 2%;
+    padding: 130px;
+}
+
+h1{
+    color: white;
+    font-size: 60px;
+    text-align: center;
+}
+
+p{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.div1{
+    width: 789px;
+    height: 550px;
+    box-sizing: border-box;
+    background-image: url('fundo1.png');
+    float: left;
+}
+
+iframe{
+    margin-top: 18%;
+    margin-left: 145px;
+}
+
+.div2{
+    width: 789px;
+    height: 550px;
+    box-sizing: border-box;
+    float: right;
+}
+
+.titulo1{
+    color: #2a7fbc;
+    margin-top: 115px;
+}
+
+.texto1{
+    color: black;
+    margin-top: 60px;
+}
+
+.clear{
+    clear: both;
+}
+
+.div3{
+    width: 789px;
+    height: 550px;
+    border: 1px solid rgb(0, 0, 0);
+    box-sizing: border-box;
+    float: left;
+    
+}
+
+.titulo2{
+    margin-top: 150px;
+    margin-left: 0%;
+    text-align: center;
+    color: #2a7fbc;
+    font-size: 45px;
+}
+
+
+.texto2{
+    color: black;
+    margin-top: 50px;
+}
+
+.div4{
+    width: 794px;
+    height: 550px;
+    border: 1px solid rgb(0, 0, 0);
+    box-sizing: border-box;
+    background-image: url('fundo2.jpg');
+    float: right;
+}
+
+iframe .video2{
+    margin-top: 18%;
+    margin-left: 145px;
+}
+
+.box-rodape{
+    background-color: #2a7fbc;
+    width: 100%;
+    padding: 250px;
+    margin-top: -27.68%;
+}
+
+.fundo-box{
+    position: absolute;
+    margin-top: 50px;
+    margin-left: 80px;
+}
+
+.box2{
+    position: relative;
+    z-index: 100;
+    background-color: #2a7fbc;
+    width: 80%;
+    margin-left: 150px;
+    margin-top: 25.5%;
+    padding: 10px;
+}
+
+.sobre{
+    color: white;
+    font-size: 20px;
+    margin-left: -87%;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+}
+
+.text{
+    color: #2a7fbc;
+    font-size: 30px;
+    margin-left: 25%;
+    margin-top: 90px;
+    text-align: justify;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+}
+
+.explicao{
+    color: black;
+    text-align: justify;
+    font-size: 15px;
+    margin-left: 50%;
+    margin-top: -165px;
+    line-height: 33px;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.equipe{
+    color: #2a7fbc;
+    font-size: 30px;
+    margin-left: -42.9%;
+    margin-top: 200px;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;
+}
+
+.editor{
+    margin-top: 35px;
+    margin-left: 380px;
+    width: 16%;
+}
+
+.text1{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: -44.5%;
+    margin-top: 35px;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: 20px;
+    margin-left: 24%;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.redatora1{
+    margin-top: -331px;
+    margin-left: 665px;
+    width: 16%;
+    float: right;
+    float: left;
+}
+
+.text2{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: -8.9%;
+    margin-top: -135px;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font2{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: 20px;
+    margin-left: 42.4%;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.redator2{
+    margin-top: -464px;
+    margin-left: 60%;
+    width: 16%;
+    float: left;
+}
+
+.text3{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: 60.5%;
+    margin-top: -137px;
+    float: left;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font3{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: -90px;
+    margin-left: 60.4%;
+    float: left;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.clear{
+    clear: both;
+}
+
+.dados1{
+    margin-top: 30px;
+    margin-left: 24%;
+    width: 16%;
+}
+
+.text4{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: -38.5%;
+    margin-top: 33.9px;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font4{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: 25px;
+    margin-left: 24.2%;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.dados2{
+    margin-top: -328px;
+    margin-left: 42%;
+    float: left;
+    width: 16%;
+}
+
+.text5{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: -2%;
+    margin-top: -140px;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font5{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: 25px;
+    margin-left: 42.3%;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.chefe{
+    margin-top: -467px;
+    margin-left: 60%;
+    float: left;
+    width: 16%;
+}
+
+.text6{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: 60.5%;
+    margin-top: -139px;
+    float: left;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font6{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: -92px;
+    margin-left: 60.5%;
+    float: left;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.programador{
+    margin-top: 35px;
+    margin-left: 24%;
+    float: left;
+    width: 16%;
+}
+
+.text7{
+    font-size: 17px;
+    color: #2a7fbc;
+    margin-left: -15.8%;
+    margin-top: 355px;
+    float: left;
+    font-family: "arial black", arial-w01-black, arial-w02-black, "arial-w10 black", sans-serif;;
+}
+
+.font7{
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+    margin-top: 400px;
+    margin-left: -15.8%;
+    float: left;
+    text-align: justify;
+    font-family: proxima-n-w01-reg, proxima-n-w05-reg, sans-serif;
+}
+
+.box-rodape2{
+    background-color: #2a7fbc;
+    width: 100%;
+    padding: 250px;
+    margin-top: 32%;
+}
