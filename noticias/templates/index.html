@@ -3,13 +3,27 @@
   {% load static %}
   <head>
     <title>Pushpad</title>
+<script>
+  (function(p,u,s,h,x){p.pushpad=p.pushpad||function(){(p.pushpad.q=p.pushpad.q||[]).push(arguments)};h=u.getElementsByTagName('head')[0];x=u.createElement('script');x.async=1;x.src=s;h.appendChild(x);})
+  (window,document,'https://pushpad.xyz/pushpad.js');
+  pushpad('init', 9041);
+  pushpad('widget');
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+      // O caminho e o escopo devem ser RAIZ
+      navigator.serviceWorker.register('/service-worker.js', {scope: '/'}).then(function(registration) {
+        console.log('Service Worker registrado com sucesso! (Registro do SW)');
+      }, function(err) {
+        console.error('Falha no registro do Service Worker:', err);
+      });
+    });
+  }
+</script>
   </head>
   <body>
     <div id="pushpad-subscribe"></div>
+</script>
   </body>
-  <script>
-    (function(p,u,s,h,x){p.pushpad=p.pushpad||function(){(p.pushpad.q=p.pushpad.q||[]).push(arguments)};h=u.getElementsByTagName('head')[0];x=u.createElement('script');x.async=1;x.src=s;h.appendChild(x);})    (window,document,'https://pushpad.xyz/pushpad.js');
-    pushpad('init', 9041);
-    pushpad('widget');
-  </script>
 </html>
