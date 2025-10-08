@@ -1,3 +1,6 @@
+from views import indexView
+from django.urls import path
+
 urlpatterns = [
-  path('', indexView.as_view(), name=index)
+  path('', indexView.as_view(), name="index")
 ]
